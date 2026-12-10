@@ -4,10 +4,6 @@ ATLAS is an interactive, local research intelligence platform. Given a scholarly
 
 Zero model training. Zero fake or hallucinated literature. Powered by public APIs, local sentence embeddings, and pluggable LLM APIs.
 
-> **Research Paper & Project Report Master Guide**: See [README_PAPER_AND_REPORT.md](README_PAPER_AND_REPORT.md) for the complete camera-ready conference paper abstract, mathematical formulations, backdate empirical lift tables, IEEE/ACM 8-page outline, and 40–60 page academic thesis structure.
->
-> **Direct Paper Generation with Claude**: See [CLAUDE_PAPER_PROMPT.md](CLAUDE_PAPER_PROMPT.md) for the turnkey prompt, pseudocode algorithms, hyperparameter table, and case study ready to give directly to Claude.
-
 ---
 
 ## Table of Contents
