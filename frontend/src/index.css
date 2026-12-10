@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* ── Design tokens ─────────────────────────────────────────────────────────── */
+:root {
+  --paper:       #EEF2F0;
+  --paper-raised:#F8FAF9;
+  --ink:         #12263A;
+  --ink-soft:    #4B5D6B;
+  --line:        #C9D4D8;
+  --water:       #1D5C7A;
+  --shoal:       #D5E6EC;
+  --mark:        #B3236B;
+  --fading:      #8A98A1;
+
+  /* Type scale */
+  --text-xs:  0.875rem;  /* 14px */
+  --text-sm:  1rem;      /* 16px */
+  --text-md:  1.25rem;   /* 20px */
+  --text-lg:  1.75rem;   /* 28px */
+  --text-hero:3.25rem;   /* 52px */
+}
+
+/* ── Tailwind theme extension ──────────────────────────────────────────────── */
+@theme {
+  --color-paper:       #EEF2F0;
+  --color-paper-raised:#F8FAF9;
+  --color-ink:         #12263A;
+  --color-ink-soft:    #4B5D6B;
+  --color-line:        #C9D4D8;
+  --color-water:       #1D5C7A;
+  --color-shoal:       #D5E6EC;
+  --color-mark:        #B3236B;
+  --color-fading:      #8A98A1;
+
+  --font-sans:    'Public Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Newsreader', Georgia, serif;
+}
+
+/* ── Base styles ───────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Newsreader', Georgia, serif;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+
+  /* Tabular numbers for stats */
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  /* Keyboard focus — water-blue outline */
+  :focus-visible {
+    outline: 2px solid var(--water);
+    outline-offset: 2px;
+  }
+
+  /* Max prose width */
+  .prose-width { max-width: 65ch; }
+
+  /* Text-size classes mapped to design scale */
+  .text-scale-xs  { font-size: var(--text-xs); }
+  .text-scale-sm  { font-size: var(--text-sm); }
+  .text-scale-md  { font-size: var(--text-md); }
+  .text-scale-lg  { font-size: var(--text-lg); }
+  .text-scale-hero{ font-size: var(--text-hero); }
+}
+
+/* ── Progress line animation ───────────────────────────────────────────────── */
+@keyframes progress-advance {
+  0%   { background-position: 0 0; }
+  100% { background-position: 40px 0; }
+}
+
+.progress-animated {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--water) 0,
+    var(--water) 60%,
+    #4A96B8 60%,
+    #4A96B8 100%
+  );
+  background-size: 40px 100%;
+  animation: progress-advance 0.8s linear infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .progress-animated { animation: none; }
+}
+
+/* ── Tab fade transition ───────────────────────────────────────────────────── */
+@keyframes tab-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.tab-panel {
+  animation: tab-fade-in 0.18s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tab-panel { animation: none; }
+}
+
+/* ── Contour SVG pattern (hero only) ─────────────────────────────────────── */
+.hero-contour {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 639px) {
+  .hero-contour { display: none; }
+}

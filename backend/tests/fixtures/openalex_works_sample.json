@@ -1,0 +1,1175 @@
+{
+  "meta": {
+    "count": 133996,
+    "db_response_time_ms": 70,
+    "page": null,
+    "per_page": 2,
+    "next_cursor": "IlsyMDcuMDM5OTUsIDE1NDg5NzkyMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjkxMjU5MjExMyddIg==",
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works where full text has (federated learning)\n  and it has an abstract\n  and published from 2019 through 2025",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "federated learning",
+            "operator": "has"
+          },
+          {
+            "column_id": "has_abstract",
+            "value": true
+          },
+          {
+            "column_id": "publication_year",
+            "value": 2019,
+            "operator": ">="
+          },
+          {
+            "column_id": "publication_year",
+            "value": 2025,
+            "operator": "<="
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:federated learning,has_abstract:true,publication_year:2019-2025&per_page=2&cursor=%2A"
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3182158470",
+      "title": "Model-Contrastive Federated Learning",
+      "publication_year": 2021,
+      "doi": "https://doi.org/10.1109/cvpr46437.2021.01057",
+      "cited_by_count": 1531,
+      "abstract_inverted_index": {
+        "Federated": [
+          0
+        ],
+        "learning": [
+          1,
+          10,
+          22,
+          58,
+          76,
+          102,
+          117
+        ],
+        "enables": [
+          2
+        ],
+        "multiple": [
+          3
+        ],
+        "parties": [
+          4
+        ],
+        "to": [
+          5,
+          24,
+          40,
+          49,
+          84,
+          91
+        ],
+        "collaboratively": [
+          6
+        ],
+        "train": [
+          7
+        ],
+        "a": [
+          8,
+          71
+        ],
+        "machine": [
+          9
+        ],
+        "model": [
+          11,
+          89
+        ],
+        "without": [
+          12
+        ],
+        "communicating": [
+          13
+        ],
+        "their": [
+          14
+        ],
+        "local": [
+          15,
+          29,
+          94
+        ],
+        "data.": [
+          16
+        ],
+        "A": [
+          17
+        ],
+        "key": [
+          18,
+          79
+        ],
+        "challenge": [
+          19
+        ],
+        "in": [
+          20,
+          53,
+          103
+        ],
+        "federated": [
+          21,
+          67,
+          75,
+          116
+        ],
+        "is": [
+          23,
+          70,
+          83
+        ],
+        "handle": [
+          25
+        ],
+        "the": [
+          26,
+          86,
+          93,
+          113
+        ],
+        "heterogeneity": [
+          27
+        ],
+        "of": [
+          28,
+          81,
+          96
+        ],
+        "data": [
+          30
+        ],
+        "distribution": [
+          31
+        ],
+        "across": [
+          32
+        ],
+        "parties.": [
+          33
+        ],
+        "Although": [
+          34
+        ],
+        "many": [
+          35
+        ],
+        "studies": [
+          36
+        ],
+        "have": [
+          37
+        ],
+        "been": [
+          38
+        ],
+        "proposed": [
+          39
+        ],
+        "address": [
+          41
+        ],
+        "this": [
+          42,
+          61
+        ],
+        "challenge,": [
+          43
+        ],
+        "we": [
+          44,
+          63
+        ],
+        "find": [
+          45
+        ],
+        "that": [
+          46,
+          109
+        ],
+        "they": [
+          47
+        ],
+        "fail": [
+          48
+        ],
+        "achieve": [
+          50
+        ],
+        "high": [
+          51
+        ],
+        "performance": [
+          52
+        ],
+        "image": [
+          54,
+          121
+        ],
+        "datasets": [
+          55
+        ],
+        "with": [
+          56
+        ],
+        "deep": [
+          57
+        ],
+        "models.": [
+          59
+        ],
+        "In": [
+          60
+        ],
+        "paper,": [
+          62
+        ],
+        "propose": [
+          64
+        ],
+        "MOON:": [
+          65
+        ],
+        "model-contrastive": [
+          66
+        ],
+        "learning.": [
+          68
+        ],
+        "MOON": [
+          69,
+          82,
+          110
+        ],
+        "simple": [
+          72
+        ],
+        "and": [
+          73
+        ],
+        "effective": [
+          74
+        ],
+        "framework.": [
+          77
+        ],
+        "The": [
+          78
+        ],
+        "idea": [
+          80
+        ],
+        "utilize": [
+          85
+        ],
+        "similarity": [
+          87
+        ],
+        "between": [
+          88
+        ],
+        "representations": [
+          90
+        ],
+        "correct": [
+          92
+        ],
+        "training": [
+          95
+        ],
+        "individual": [
+          97
+        ],
+        "parties,": [
+          98
+        ],
+        "i.e.,": [
+          99
+        ],
+        "conducting": [
+          100
+        ],
+        "contrastive": [
+          101
+        ],
+        "model-level.": [
+          104
+        ],
+        "Our": [
+          105
+        ],
+        "extensive": [
+          106
+        ],
+        "experiments": [
+          107
+        ],
+        "show": [
+          108
+        ],
+        "significantly": [
+          111
+        ],
+        "outperforms": [
+          112
+        ],
+        "other": [
+          114
+        ],
+        "state-of-the-art": [
+          115
+        ],
+        "algorithms": [
+          118
+        ],
+        "on": [
+          119
+        ],
+        "various": [
+          120
+        ],
+        "classification": [
+          122
+        ],
+        "tasks.": [
+          123
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5055253913",
+            "display_name": "Qinbin Li",
+            "orcid": "https://orcid.org/0000-0002-6539-6443",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6539-6443"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165932596",
+              "display_name": "National University of Singapore",
+              "ror": "https://ror.org/01tgyzw49",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ],
+          "countries": [
+            "SG"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Qinbin Li",
+          "raw_affiliation_strings": [
+            "National University of Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "National University of Singapore",
+              "institution_ids": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039946576",
+            "display_name": "Bingsheng He",
+            "orcid": "https://orcid.org/0000-0001-8618-4581",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8618-4581"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165932596",
+              "display_name": "National University of Singapore",
+              "ror": "https://ror.org/01tgyzw49",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ],
+          "countries": [
+            "SG"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Bingsheng He",
+          "raw_affiliation_strings": [
+            "National University of Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "National University of Singapore",
+              "institution_ids": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019426968",
+            "display_name": "Dawn Xiaodong Song",
+            "orcid": "https://orcid.org/0000-0001-9745-6802",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9745-6802"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Dawn Song",
+          "raw_affiliation_strings": [
+            "UC Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1109/cvpr46437.2021.01057",
+        "doi": "https://doi.org/10.1109/cvpr46437.2021.01057",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/cvpr46437.2021.01057",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210176548",
+          "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+          "issn_l": "1063-6919",
+          "issn": [
+            "1063-6919",
+            "2332-564X",
+            "2575-7075"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "raw_type": "proceedings-article"
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10764",
+        "display_name": "Privacy-Preserving Technologies in Data",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1702",
+          "display_name": "Artificial Intelligence"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/federated-learning",
+          "display_name": "federated learning",
+          "score": 0.9580000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/data-heterogeneity",
+          "display_name": "data heterogeneity",
+          "score": 0.7870000004768372
+        },
+        {
+          "id": "https://openalex.org/keywords/contrastive-learning",
+          "display_name": "contrastive learning",
+          "score": 0.7279999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/image-classification",
+          "display_name": "image classification",
+          "score": 0.9290000200271606
+        },
+        {
+          "id": "https://openalex.org/keywords/moon",
+          "display_name": "Moon",
+          "score": 0.6209999918937683
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2912592113",
+      "title": "Agnostic Federated Learning",
+      "publication_year": 2019,
+      "doi": "https://doi.org/10.48550/arxiv.1902.00146",
+      "cited_by_count": 396,
+      "abstract_inverted_index": {
+        "A": [
+          0
+        ],
+        "key": [
+          1
+        ],
+        "learning": [
+          2,
+          92,
+          160
+        ],
+        "scenario": [
+          3
+        ],
+        "in": [
+          4,
+          144
+        ],
+        "large-scale": [
+          5
+        ],
+        "applications": [
+          6
+        ],
+        "is": [
+          7,
+          16,
+          59
+        ],
+        "that": [
+          8,
+          76
+        ],
+        "of": [
+          9,
+          26,
+          51,
+          69,
+          83,
+          100,
+          141,
+          156
+        ],
+        "federated": [
+          10,
+          37,
+          53,
+          105,
+          148
+        ],
+        "learning,": [
+          11,
+          54,
+          149
+        ],
+        "where": [
+          12,
+          55,
+          172
+        ],
+        "a": [
+          13,
+          23,
+          48,
+          67,
+          81,
+          110,
+          128
+        ],
+        "centralized": [
+          14,
+          57
+        ],
+        "model": [
+          15,
+          58
+        ],
+        "trained": [
+          17
+        ],
+        "based": [
+          18
+        ],
+        "on": [
+          19
+        ],
+        "data": [
+          20
+        ],
+        "originating": [
+          21
+        ],
+        "from": [
+          22
+        ],
+        "large": [
+          24
+        ],
+        "number": [
+          25
+        ],
+        "clients.": [
+          27,
+          44
+        ],
+        "We": [
+          28,
+          73,
+          85,
+          107,
+          135
+        ],
+        "argue": [
+          29
+        ],
+        "that,": [
+          30
+        ],
+        "with": [
+          31,
+          93
+        ],
+        "the": [
+          32,
+          56,
+          70,
+          98,
+          117,
+          139,
+          173
+        ],
+        "existing": [
+          33
+        ],
+        "training": [
+          34,
+          174
+        ],
+        "and": [
+          35,
+          132,
+          152,
+          169,
+          175
+        ],
+        "inference,": [
+          36
+        ],
+        "models": [
+          38
+        ],
+        "can": [
+          39,
+          154
+        ],
+        "be": [
+          40,
+          155
+        ],
+        "biased": [
+          41
+        ],
+        "towards": [
+          42
+        ],
+        "different": [
+          43
+        ],
+        "Instead,": [
+          45
+        ],
+        "we": [
+          46,
+          123
+        ],
+        "propose": [
+          47
+        ],
+        "new": [
+          49
+        ],
+        "framework": [
+          50,
+          78,
+          151
+        ],
+        "agnostic": [
+          52,
+          104
+        ],
+        "optimized": [
+          60
+        ],
+        "for": [
+          61,
+          91,
+          103,
+          115,
+          121
+        ],
+        "any": [
+          62
+        ],
+        "target": [
+          63
+        ],
+        "distribution": [
+          64
+        ],
+        "formed": [
+          65
+        ],
+        "by": [
+          66
+        ],
+        "mixture": [
+          68
+        ],
+        "client": [
+          71
+        ],
+        "distributions.": [
+          72
+        ],
+        "further": [
+          74,
+          136
+        ],
+        "show": [
+          75
+        ],
+        "this": [
+          77,
+          94
+        ],
+        "naturally": [
+          79
+        ],
+        "yields": [
+          80
+        ],
+        "notion": [
+          82
+        ],
+        "fairness.": [
+          84
+        ],
+        "present": [
+          86
+        ],
+        "data-dependent": [
+          87
+        ],
+        "Rademacher": [
+          88
+        ],
+        "complexity": [
+          89
+        ],
+        "guarantees": [
+          90
+        ],
+        "objective,": [
+          95
+        ],
+        "which": [
+          96,
+          122
+        ],
+        "guide": [
+          97
+        ],
+        "definition": [
+          99
+        ],
+        "an": [
+          101
+        ],
+        "algorithm": [
+          102,
+          114,
+          153
+        ],
+        "learning.": [
+          106
+        ],
+        "also": [
+          108
+        ],
+        "give": [
+          109
+        ],
+        "fast": [
+          111
+        ],
+        "stochastic": [
+          112
+        ],
+        "optimization": [
+          113,
+          119
+        ],
+        "solving": [
+          116
+        ],
+        "corresponding": [
+          118
+        ],
+        "problem,": [
+          120
+        ],
+        "prove": [
+          124
+        ],
+        "convergence": [
+          125
+        ],
+        "bounds,": [
+          126
+        ],
+        "assuming": [
+          127
+        ],
+        "convex": [
+          129
+        ],
+        "loss": [
+          130
+        ],
+        "function": [
+          131
+        ],
+        "hypothesis": [
+          133
+        ],
+        "set.": [
+          134
+        ],
+        "empirically": [
+          137
+        ],
+        "demonstrate": [
+          138
+        ],
+        "benefits": [
+          140
+        ],
+        "our": [
+          142,
+          150
+        ],
+        "approach": [
+          143
+        ],
+        "several": [
+          145
+        ],
+        "datasets.": [
+          146
+        ],
+        "Beyond": [
+          147
+        ],
+        "interest": [
+          157
+        ],
+        "to": [
+          158
+        ],
+        "other": [
+          159,
+          170
+        ],
+        "scenarios": [
+          161
+        ],
+        "such": [
+          162
+        ],
+        "as": [
+          163
+        ],
+        "cloud": [
+          164
+        ],
+        "computing,": [
+          165
+        ],
+        "domain": [
+          166
+        ],
+        "adaptation,": [
+          167
+        ],
+        "drifting,": [
+          168
+        ],
+        "contexts": [
+          171
+        ],
+        "test": [
+          176
+        ],
+        "distributions": [
+          177
+        ],
+        "do": [
+          178
+        ],
+        "not": [
+          179
+        ],
+        "coincide.": [
+          180
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5058849006",
+            "display_name": "Mehryar Mohri",
+            "orcid": "https://orcid.org/0000-0002-3987-9847",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3987-9847"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Mohri, Mehryar",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062844614",
+            "display_name": "Gary Sivek",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210128969",
+              "display_name": "Alphabet (United States)",
+              "ror": "https://ror.org/02e9yx751",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Sivek, Gary",
+          "raw_affiliation_strings": [
+            "Alphabet Inc"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Alphabet Inc",
+              "institution_ids": [
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103890688",
+            "display_name": "Ananda Theertha Suresh",
+            "orcid": "https://orcid.org/0009-0009-9093-2701",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-9093-2701"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210128969",
+              "display_name": "Alphabet (United States)",
+              "ror": "https://ror.org/02e9yx751",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Suresh, Ananda Theertha",
+          "raw_affiliation_strings": [
+            "Alphabet Inc"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Alphabet Inc",
+              "institution_ids": [
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1902.00146",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1902.00146",
+        "pdf_url": "https://arxiv.org/pdf/1902.00146",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv (Cornell University)",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I205783295",
+          "host_organization_name": "Cornell University",
+          "host_organization_lineage": [
+            "https://openalex.org/I205783295"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10764",
+        "display_name": "Privacy-Preserving Technologies in Data",
+        "score": 0.9976000189781189,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1702",
+          "display_name": "Artificial Intelligence"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/federated-learning",
+          "display_name": "federated learning",
+          "score": 0.7770000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/fairness",
+          "display_name": "fairness",
+          "score": 0.550000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/rademacher-complexity",
+          "display_name": "Rademacher complexity",
+          "score": 0.9629999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/stochastic-optimization",
+          "display_name": "stochastic optimization",
+          "score": 0.7839999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/convergence-bounds",
+          "display_name": "convergence bounds",
+          "score": 0.9649999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/domain-adaptation",
+          "display_name": "domain adaptation",
+          "score": 0.6600000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/drifting",
+          "display_name": "drifting",
+          "score": 0.3580000102519989
+        },
+        {
+          "id": "https://openalex.org/keywords/training-test-distribution-mismatch",
+          "display_name": "training-test distribution mismatch",
+          "score": 0.6129999756813049
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

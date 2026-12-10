@@ -1,0 +1,1181 @@
+{
+  "meta": {
+    "count": 933,
+    "db_response_time_ms": 55,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works where published in 2024 and raw affiliation has (\"KLE\" AND Tech*)",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "publication_year",
+            "value": 2024
+          },
+          {
+            "column_id": "raw_affiliation_strings.search.exact",
+            "value": "KLE",
+            "operator": "has"
+          },
+          {
+            "column_id": "raw_affiliation_strings.search.exact",
+            "value": "Tech*",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=publication_year:2024,raw_affiliation_strings.search.exact:KLE,raw_affiliation_strings.search.exact:Tech%2A&per_page=3"
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4395449486",
+      "title": "Sweat permeable and ultrahigh strength 3D PVDF piezoelectric nanoyarn fabric strain sensor",
+      "publication_year": 2024,
+      "cited_by_count": 246,
+      "doi": "https://doi.org/10.1038/s41467-024-47810-7",
+      "primary_location": {
+        "id": "doi:10.1038/s41467-024-47810-7",
+        "doi": "https://doi.org/10.1038/s41467-024-47810-7",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41467-024-47810-7",
+        "pdf_url": "https://www.nature.com/articles/s41467-024-47810-7.pdf",
+        "source": {
+          "id": "https://openalex.org/S64187185",
+          "display_name": "Nature Communications",
+          "issn_l": "2041-1723",
+          "issn": [
+            "2041-1723"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Nature Communications",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5041535237",
+            "display_name": "Wei Fan",
+            "orcid": "https://orcid.org/0000-0001-9850-9734",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9850-9734"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Wei Fan",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China. fanwei@xpu.edu.cn"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9850-9734",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China. fanwei@xpu.edu.cn",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5010707671",
+            "display_name": "Ruixin Lei",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Ruixin Lei",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111234409",
+            "display_name": "Hao Dou",
+            "orcid": "https://orcid.org/0009-0004-4325-5764",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-4325-5764"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Hao Dou",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5071709906",
+            "display_name": "Zheng Ying Wu",
+            "orcid": "https://orcid.org/0000-0002-2563-3387",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2563-3387"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Zheng Wu",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2563-3387",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101631338",
+            "display_name": "Linlin Lu",
+            "orcid": "https://orcid.org/0000-0002-1520-9590",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1520-9590"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Linlin Lu",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100645205",
+            "display_name": "Shujuan Wang",
+            "orcid": "https://orcid.org/0000-0001-7004-1551",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7004-1551",
+              "https://orcid.org/0009-0007-0523-9271"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I87445476",
+              "display_name": "Xi'an Jiaotong University",
+              "ror": "https://ror.org/017zhmm22",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I87445476"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Shujuan Wang",
+          "raw_affiliation_strings": [
+            "School of Chemistry, Xi'an Jiaotong University, Xi'an, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Chemistry, Xi'an Jiaotong University, Xi'an, China",
+              "institution_ids": [
+                "https://openalex.org/I87445476"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5069367362",
+            "display_name": "Xuqing Liu",
+            "orcid": "https://orcid.org/0000-0001-5998-6546",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5998-6546"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I17145004",
+              "display_name": "Northwestern Polytechnical University",
+              "ror": "https://ror.org/01y0j0j86",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I17145004"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4391768207",
+              "display_name": "State Key Laboratory of Solidification Processing",
+              "ror": "https://ror.org/024dcqa50",
+              "country_code": null,
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I17145004",
+                "https://openalex.org/I4391768207"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Xuqing Liu",
+          "raw_affiliation_strings": [
+            "State Key Laboratory of Solidification Processing, Center of Advanced Lubrication and Seal Materials, School of Materials Science and Engineering, Northwestern Polytechnical University, Xi'an, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "State Key Laboratory of Solidification Processing, Center of Advanced Lubrication and Seal Materials, School of Materials Science and Engineering, Northwestern Polytechnical University, Xi'an, China",
+              "institution_ids": [
+                "https://openalex.org/I17145004",
+                "https://openalex.org/I4391768207"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101565038",
+            "display_name": "Wei\u2010Chun Chen",
+            "orcid": "https://orcid.org/0000-0002-7354-571X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7354-571X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27599042",
+              "display_name": "Xi'an Polytechnic University",
+              "ror": "https://ror.org/03442p831",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Weichun Chen",
+          "raw_affiliation_strings": [
+            "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Textile Science and Engineering, Key Laboratory of Functional Textile Material and Product of Ministry of Education, Institute of Flexible electronics and Intelligent Textile, Xi'an Polytechnic University, Xi'an, Shaanxi, China",
+              "institution_ids": [
+                "https://openalex.org/I27599042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045113724",
+            "display_name": "Mashallah Rezakazemi",
+            "orcid": "https://orcid.org/0000-0002-9980-6682",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9980-6682"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I176861719",
+              "display_name": "University of Shahrood",
+              "ror": "https://ror.org/00yqvtm78",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176861719"
+              ]
+            }
+          ],
+          "countries": [
+            "IR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Mashallah Rezakazemi",
+          "raw_affiliation_strings": [
+            "Faculty of Chemical and Materials Engineering, Shahrood University of Technology, Shahrood, Iran. mashalah.rezakazemi@gmail.com"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9980-6682",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Chemical and Materials Engineering, Shahrood University of Technology, Shahrood, Iran. mashalah.rezakazemi@gmail.com",
+              "institution_ids": [
+                "https://openalex.org/I176861719"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5076026149",
+            "display_name": "Tejraj Malleshappa Aminabhavi",
+            "orcid": "https://orcid.org/0000-0002-5613-3916",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5613-3916"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I197347611",
+              "display_name": "Korea University",
+              "ror": "https://ror.org/047dqcg40",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I197347611"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN",
+            "KR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Tejraj M. Aminabhavi",
+          "raw_affiliation_strings": [
+            "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, India and Korea University, Seoul, Republic of Korea"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5613-3916",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, India and Korea University, Seoul, Republic of Korea",
+              "institution_ids": [
+                "https://openalex.org/I197347611",
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100421454",
+            "display_name": "Yi Li",
+            "orcid": "https://orcid.org/0000-0002-2092-4505",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2092-4505",
+              "https://orcid.org/0000-0003-3259-3026"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28407311",
+              "display_name": "University of Manchester",
+              "ror": "https://ror.org/027m9bs27",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28407311"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Yi Li",
+          "raw_affiliation_strings": [
+            "Department of Materials, University of Manchester, Oxford Road, Manchester, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2092-4505",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Materials, University of Manchester, Oxford Road, Manchester, UK",
+              "institution_ids": [
+                "https://openalex.org/I28407311"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019885918",
+            "display_name": "Shengbo Ge",
+            "orcid": "https://orcid.org/0000-0001-6666-8423",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6666-8423"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I167027274",
+              "display_name": "Nanjing Forestry University",
+              "ror": "https://ror.org/03m96p165",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I167027274"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Shengbo Ge",
+          "raw_affiliation_strings": [
+            "Co-Innovation Center of Efficient Processing and Utilization of Forest Resources, College of Materials Science and Engineering, Nanjing Forestry University, Nanjing, China. geshengbo@njfu.edu.cn"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6666-8423",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Co-Innovation Center of Efficient Processing and Utilization of Forest Resources, College of Materials Science and Engineering, Nanjing Forestry University, Nanjing, China. geshengbo@njfu.edu.cn",
+              "institution_ids": [
+                "https://openalex.org/I167027274"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392611955",
+      "title": "Advances in hydrogen storage with metal hydrides: Mechanisms, materials, and challenges",
+      "publication_year": 2024,
+      "cited_by_count": 212,
+      "doi": "https://doi.org/10.1016/j.ijhydene.2024.02.335",
+      "primary_location": {
+        "id": "doi:10.1016/j.ijhydene.2024.02.335",
+        "doi": "https://doi.org/10.1016/j.ijhydene.2024.02.335",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.ijhydene.2024.02.335",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S48860480",
+          "display_name": "International Journal of Hydrogen Energy",
+          "issn_l": "0360-3199",
+          "issn": [
+            "0360-3199",
+            "1879-3487"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Journal of Hydrogen Energy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5090720352",
+            "display_name": "K. S. Nivedhitha",
+            "orcid": "https://orcid.org/0000-0002-6251-0829",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6251-0829"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "K.S. Nivedhitha",
+          "raw_affiliation_strings": [
+            "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6251-0829",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India",
+              "institution_ids": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5094103851",
+            "display_name": "T. Beena",
+            "orcid": "https://orcid.org/0000-0002-9845-6705",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9845-6705"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I145286018",
+              "display_name": "SRM Institute of Science and Technology",
+              "ror": "https://ror.org/050113w36",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I145286018"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "T. Beena",
+          "raw_affiliation_strings": [
+            "Department of Physics, SRM Institute of Science and Technology, Ramapuram Campus, Ramapuram, Chennai, 600 089, Tamilnadu, India"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9845-6705",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, SRM Institute of Science and Technology, Ramapuram Campus, Ramapuram, Chennai, 600 089, Tamilnadu, India",
+              "institution_ids": [
+                "https://openalex.org/I145286018"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102819017",
+            "display_name": "Nagaraj R. Banapurmath",
+            "orcid": "https://orcid.org/0000-0001-5577-8897",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5577-8897"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "N.R. Banapurmath",
+          "raw_affiliation_strings": [
+            "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India",
+              "institution_ids": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5049988757",
+            "display_name": "M. A. Umarfarooq",
+            "orcid": "https://orcid.org/0000-0002-9369-7913",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9369-7913"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I110360157",
+              "display_name": "Lovely Professional University",
+              "ror": "https://ror.org/00et6q107",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110360157"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "M.A. Umarfarooq",
+          "raw_affiliation_strings": [
+            "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India",
+            "Division of Research and Development, Lovely Professional University, Phagwara 144411, Punjab, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India",
+              "institution_ids": [
+                "https://openalex.org/I3132975163"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Division of Research and Development, Lovely Professional University, Phagwara 144411, Punjab, India",
+              "institution_ids": [
+                "https://openalex.org/I110360157"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112609372",
+            "display_name": "R. Venkatesh",
+            "orcid": "https://orcid.org/0000-0003-1849-2448",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1849-2448"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Venkatesh Ramasamy",
+          "raw_affiliation_strings": [
+            "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Material Science, School of Mechanical Engineering, KLE Technological University, Hubballi, Karnataka, 580031, India",
+              "institution_ids": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083190086",
+            "display_name": "Manzoore Elahi M. Soudagar",
+            "orcid": "https://orcid.org/0000-0002-0935-2040",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0935-2040"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I119217307",
+              "display_name": "Opole University of Technology",
+              "ror": "https://ror.org/05sj5k538",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I119217307"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4101805",
+              "display_name": "Y\u0131ld\u0131z Technical University",
+              "ror": "https://ror.org/0547yzj13",
+              "country_code": "TR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4101805"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I60054993",
+              "display_name": "Graphic Era University",
+              "ror": "https://ror.org/03wqgqd89",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60054993"
+              ]
+            }
+          ],
+          "countries": [
+            "IN",
+            "PL",
+            "TR"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Manzoore Elahi M. Soudagar",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, Graphic Era (Deemed to be University), Dehradun, Uttarakhand, 248002, India",
+            "Department of Mechanical Engineering, Mechanical Engineering Faculty, Yildiz Technical University, Istanbul, 34349, T\u00fcrkiye",
+            "Faculty of Mechanical Engineering, Opole University of Technology, 45-758 Opole, Poland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Graphic Era (Deemed to be University), Dehradun, Uttarakhand, 248002, India",
+              "institution_ids": [
+                "https://openalex.org/I60054993"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Mechanical Engineering Faculty, Yildiz Technical University, Istanbul, 34349, T\u00fcrkiye",
+              "institution_ids": [
+                "https://openalex.org/I4101805"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Faculty of Mechanical Engineering, Opole University of Technology, 45-758 Opole, Poland",
+              "institution_ids": [
+                "https://openalex.org/I119217307"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5084774480",
+            "display_name": "\u00dcmit A\u011fbulut",
+            "orcid": "https://orcid.org/0000-0002-6635-6494",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6635-6494"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4101805",
+              "display_name": "Y\u0131ld\u0131z Technical University",
+              "ror": "https://ror.org/0547yzj13",
+              "country_code": "TR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4101805"
+              ]
+            }
+          ],
+          "countries": [
+            "TR"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "\u00dcmit A\u011fbulut",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, Mechanical Engineering Faculty, Yildiz Technical University, Istanbul, 34349, T\u00fcrkiye"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6635-6494",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Mechanical Engineering Faculty, Yildiz Technical University, Istanbul, 34349, T\u00fcrkiye",
+              "institution_ids": [
+                "https://openalex.org/I4101805"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401283466",
+      "title": "Biochar-enhanced bioremediation of eutrophic waters impacted by algal blooms",
+      "publication_year": 2024,
+      "cited_by_count": 107,
+      "doi": "https://doi.org/10.1016/j.jenvman.2024.122044",
+      "primary_location": {
+        "id": "doi:10.1016/j.jenvman.2024.122044",
+        "doi": "https://doi.org/10.1016/j.jenvman.2024.122044",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.jenvman.2024.122044",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S44455300",
+          "display_name": "Journal of Environmental Management",
+          "issn_l": "0301-4797",
+          "issn": [
+            "0301-4797",
+            "1095-8630"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-2",
+            "ki-jl-1",
+            "medline",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Environmental Management",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5014458126",
+            "display_name": "Yasser Vasseghian",
+            "orcid": "https://orcid.org/0000-0001-6225-627X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6225-627X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99908691",
+              "display_name": "Yuan Ze University",
+              "ror": "https://ror.org/01fv1ds98",
+              "country_code": "TW",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99908691"
+              ]
+            }
+          ],
+          "countries": [
+            "TW"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Yasser Vasseghian",
+          "raw_affiliation_strings": [
+            "Department of Chemical Engineering and Material Science, Yuan Ze University, Taiwan. Electronic address: vasseghian@saturn.yzu.edu.tw"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6225-627X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemical Engineering and Material Science, Yuan Ze University, Taiwan. Electronic address: vasseghian@saturn.yzu.edu.tw",
+              "institution_ids": [
+                "https://openalex.org/I99908691"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5046975043",
+            "display_name": "Megha M. Nadagouda",
+            "orcid": "https://orcid.org/0009-0000-9632-3565",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-9632-3565"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63135867",
+              "display_name": "University of Cincinnati",
+              "ror": "https://ror.org/01e3m7079",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63135867"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Megha M. Nadagouda",
+          "raw_affiliation_strings": [
+            "University of Cincinnati, 2600 Clifton Ave, Cincinnati, OH, 45221, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0000-9632-3565",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Cincinnati, 2600 Clifton Ave, Cincinnati, OH, 45221, USA",
+              "institution_ids": [
+                "https://openalex.org/I63135867"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5076026149",
+            "display_name": "Tejraj Malleshappa Aminabhavi",
+            "orcid": "https://orcid.org/0000-0002-5613-3916",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5613-3916"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I101407740",
+              "display_name": "Chandigarh University",
+              "ror": "https://ror.org/05t4pvx35",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I101407740"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I197347611",
+              "display_name": "Korea University",
+              "ror": "https://ror.org/047dqcg40",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I197347611"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3132975163",
+              "display_name": "KLE Technological University",
+              "ror": "https://ror.org/04yh52k23",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ],
+          "countries": [
+            "IN",
+            "KR"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Tejraj M. Aminabhavi",
+          "raw_affiliation_strings": [
+            "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, Karnataka, 580 031, India; Korea University, Seoul, 02841, Republic of Korea; University Center for Research & Development (UCRD), Chandigarh University, Gharuan, Mohali, 140413, Punjab, India. Electronic address: aminabhavit@gmail.com"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5613-3916",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, Karnataka, 580 031, India; Korea University, Seoul, 02841, Republic of Korea; University Center for Research & Development (UCRD), Chandigarh University, Gharuan, Mohali, 140413, Punjab, India. Electronic address: aminabhavit@gmail.com",
+              "institution_ids": [
+                "https://openalex.org/I101407740",
+                "https://openalex.org/I197347611",
+                "https://openalex.org/I3132975163"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}
