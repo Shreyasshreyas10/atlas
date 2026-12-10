@@ -6,7 +6,6 @@ import logging
 from typing import Any
 
 import numpy as np
-from sklearn.feature_extraction.text import CountVectorizer
 
 from app.config import get_settings
 from app.services import llm
@@ -25,6 +24,8 @@ def compute_ctfidf_keywords(
     n_clusters = len(cluster_texts)
     if n_clusters == 0:
         return []
+
+    from sklearn.feature_extraction.text import CountVectorizer
 
     try:
         vectorizer = CountVectorizer(stop_words="english", max_features=10000)

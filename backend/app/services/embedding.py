@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
 
 from app.config import get_settings
+
+if TYPE_CHECKING:
+    from sentence_transformers import SentenceTransformer
 
 _model_cache: dict[str, SentenceTransformer] = {}
 
 
 def get_embedding_model(model_name: str | None = None) -> SentenceTransformer:
+    from sentence_transformers import SentenceTransformer
+
     name = model_name or get_settings().embed_model
     if name not in _model_cache:
         _model_cache[name] = SentenceTransformer(name)

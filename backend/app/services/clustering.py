@@ -5,9 +5,7 @@ from __future__ import annotations
 import logging
 from typing import Any
 
-import hdbscan
 import numpy as np
-import umap
 
 logger = logging.getLogger(__name__)
 
@@ -17,6 +15,8 @@ def compute_umap_2d(embeddings: np.ndarray, random_state: int = 42) -> np.ndarra
     n_samples = len(embeddings)
     if n_samples < 3:
         return np.zeros((n_samples, 2), dtype=np.float32)
+
+    import umap
 
     n_neighbors = min(15, max(2, n_samples - 1))
     reducer = umap.UMAP(
@@ -38,6 +38,8 @@ def compute_umap_5d(embeddings: np.ndarray, random_state: int = 42) -> np.ndarra
 
     n_neighbors = min(15, max(2, n_samples - 1))
     n_components = min(5, n_samples - 1)
+    import umap
+
     reducer = umap.UMAP(
         n_components=n_components,
         n_neighbors=n_neighbors,
@@ -153,6 +155,8 @@ def cluster_embeddings(
     reduced_5d = compute_umap_5d(embeddings, random_state=random_state)
 
     # 3. HDBSCAN with retries aiming for 6 to 25 clusters
+    import hdbscan
+
     initial_mcs = max(15, n_samples // 80)
     if n_samples < 40:
         initial_mcs = max(3, n_samples // 5)

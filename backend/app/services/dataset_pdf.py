@@ -8,9 +8,6 @@ import json
 from datetime import datetime, timezone
 from typing import Any
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
@@ -28,6 +25,15 @@ from sqlalchemy.orm import Session
 from app.models import Cluster, Dataset, Gap, Idea
 
 
+def _get_pyplot():
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    return plt
+
+
 TREND_COLORS = {
     "rising": "#f97316",
     "steady": "#14b8a6",
@@ -38,6 +44,7 @@ TREND_COLORS = {
 
 def render_map_image(clusters: list[Cluster], gaps: list[Gap]) -> bytes:
     """Render topic map with cluster bubbles and dashed gap lines to PNG bytes."""
+    plt = _get_pyplot()
     fig, ax = plt.subplots(figsize=(7.0, 4.8), dpi=150)
     fig.patch.set_facecolor("#0f172a")
     ax.set_facecolor("#1e293b")
@@ -83,6 +90,7 @@ def render_map_image(clusters: list[Cluster], gaps: list[Gap]) -> bytes:
 
 def render_trends_image(clusters: list[Cluster]) -> bytes:
     """Render yearly cluster share trends to PNG bytes."""
+    plt = _get_pyplot()
     fig, ax = plt.subplots(figsize=(7.0, 3.6), dpi=150)
     fig.patch.set_facecolor("#0f172a")
     ax.set_facecolor("#1e293b")
