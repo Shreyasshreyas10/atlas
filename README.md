@@ -27,7 +27,7 @@ Zero model training. Zero fake or hallucinated literature. Powered by public API
 
 ### 1. Clone & Configure Environment
 ```bash
-git clone https://github.com/atlas/atlas.git
+git clone https://github.com/Shreyasshreyas10/atlas.git
 cd atlas
 
 # Copy environment template
